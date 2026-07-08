@@ -31,7 +31,7 @@ const SectionTitle = ({
         transition={{
           duration: 0.6,
         }}
-        className="font-poppins text-4xl font-bold md:text-5xl"
+        className="font-poppins text-3xl sm:text-4xl md:text-5xl font-bold"
       >
         {title}
       </motion.h2>

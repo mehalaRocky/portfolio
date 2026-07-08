@@ -9,7 +9,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center bg-radial pt-[var(--navbar-height)] pb-20"
+      className="relative flex min-h-screen items-center bg-radial pt-[var(--navbar-height)] pb-20 overflow-x-hidden"
     >
       <FloatingShapes />
 

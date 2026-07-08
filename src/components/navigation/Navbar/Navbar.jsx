@@ -41,7 +41,7 @@ const Navbar = () => {
         className="fixed left-0 top-0 z-[1000] w-full pointer-events-none"
       >
         <div className="px-4 pt-4 sm:px-6">
-          <div className="mx-auto max-w-[95vw] xl:max-w-[1320px]">
+          <div className="mx-auto w-full max-w-7xl">
 
             {/* ── Pill ─────────────────────────────────────────── */}
             <div

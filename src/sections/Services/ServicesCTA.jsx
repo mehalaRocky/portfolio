@@ -12,7 +12,7 @@ const ServicesCTA = () => {
         Ready to transform your data into actionable insights? I'm here to help with data analysis, process optimization, reporting, and business intelligence solutions that drive smarter decisions.
       </p>
 
-      <Button className="mt-6 sm:mt-8 bg-white text-slate-900 hover:bg-white/90" onClick={() => scrollToSection("contact")}>
+      <Button className="mt-6 sm:mt-8 w-full sm:w-auto bg-white text-slate-900 hover:bg-white/90" onClick={() => scrollToSection("contact")}>
         Get In Touch
       </Button>
     </div>

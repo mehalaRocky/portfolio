@@ -12,7 +12,7 @@ const ProjectFilter = () => {
           transition={{ type: 'spring', stiffness: 380, damping: 22 }}
           className={[
             'relative flex h-14 items-center gap-2.5 overflow-hidden',
-            'rounded-full px-8',
+            'rounded-full px-4 sm:px-8',
             'bg-gradient-to-r from-violet-600 to-pink-500',
             'text-white',
             'shadow-[0_8px_32px_rgba(124,58,237,0.45),0_2px_8px_rgba(236,72,153,0.25)]',

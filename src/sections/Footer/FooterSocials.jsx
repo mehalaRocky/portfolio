@@ -54,7 +54,7 @@ const FooterSocials = () => {
       <div className="mt-8">
         <p
           className="
-          text-[var(--color-muted)]
+          text-[var(--color-muted)] break-all
           "
         >
           mehalaramachandran.66@gmail.com

@@ -11,7 +11,7 @@ const ProcessSection = () => {
         className="
         mb-12
         text-center
-        text-4xl
+        text-2xl sm:text-3xl lg:text-4xl
         font-bold
         "
       >

@@ -14,13 +14,13 @@ const FloatingShapes = () => {
         }}
         className="
         absolute
-        left-20
+        left-10 sm:left-20
         top-40
-        h-28
-        w-28
+        h-20 sm:h-28
+        w-20 sm:w-28
         rounded-full
         bg-violet-500/20
-        blur-3xl
+        blur-2xl sm:blur-3xl
         "
       />
 
@@ -35,13 +35,13 @@ const FloatingShapes = () => {
         }}
         className="
         absolute
-        right-20
+        right-10 sm:right-20
         top-60
-        h-40
-        w-40
+        h-28 sm:h-40
+        w-28 sm:w-40
         rounded-full
         bg-pink-500/20
-        blur-3xl
+        blur-2xl sm:blur-3xl
         "
       />
 
@@ -57,11 +57,12 @@ const FloatingShapes = () => {
         absolute
         bottom-20
         left-1/2
-        h-24
-        w-24
+        -translate-x-1/2
+        h-16 sm:h-24
+        w-16 sm:w-24
         rounded-full
         bg-amber-400/20
-        blur-2xl
+        blur-xl sm:blur-2xl
         "
       />
     </>
